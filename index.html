@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ammara Sultan | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #edf1f7;
+            color: #26364a;
+        }
+
+        header {
+            background: linear-gradient(120deg, #102947, #193b67);
+            color: white;
+            text-align: center;
+            padding: 30px 15px 0;
+        }
+
+        header h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 14px;
+            color: #e0b94d;
+            margin: 7px 0;
+        }
+
+        header small {
+            color: #dce5f0;
+        }
+
+        nav {
+            margin-top: 15px;
+            padding: 15px;
+            border-top: 1px solid #ffffff20;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #e0b94d;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000010;
+        }
+
+        h2 {
+            color: #18395f;
+            font-size: 22px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #d6aa37;
+            display: inline-block;
+            padding-bottom: 7px;
+        }
+
+        .about-content {
+            display: flex;
+            gap: 20px;
+            align-items: flex-start;
+        }
+
+        .about-content img {
+            width: 150px;
+            height: 180px;
+            object-fit: cover;
+            border: 2px solid #18395f;
+            border-radius: 5px;
+        }
+
+        .about-content p {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        ul {
+            padding-left: 22px;
+            line-height: 2;
+        }
+
+        footer {
+            background: #102947;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            font-size: 13px;
+        }
+
+        @media (max-width: 550px) {
+            .about-content {
+                flex-direction: column;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Ammara Sultan</h1>
+        <p>BS Embedded Systems Portfolio</p>
+        <small>
+            Air University, Islamabad · Semester 1 · Fall 2026
+        </small>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#courses">Courses</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <div class="container">
+
+        <section id="about">
+            <h2>About Me</h2>
+
+            <div class="about-content">
+                <img src="profile.jpg" alt="Ammara Sultan">
+
+                <div>
+                    <p>
+                        I am Ammara Sultan, a first-semester BS Embedded
+                        Systems student at Air University, Islamabad,
+                        in the Department of Embedded Systems and Security,
+                        National Cyber Security Academy (NCSA).
+                    </p>
+
+                    <p style="margin-top: 12px;">
+                        This semester I am building my foundation in
+                        programming, information and communication
+                        technology, discrete structures and introductory
+                        cyber security.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses">
+            <h2>My Courses</h2>
+            <ul>
+                <li>Programming</li>
+                <li>Information and Communication Technology</li>
+                <li>Discrete Structures</li>
+                <li>Introduction to Cyber Security</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>
+                Air University, Islamabad, Pakistan
+            </p>
+            <p>
+                BS Embedded Systems – Semester 1
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        © 2026 Ammara Sultan | BS Embedded Systems Portfolio
+    </footer>
+
+</body>
+</html>
